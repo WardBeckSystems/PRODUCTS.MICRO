@@ -1,0 +1,18 @@
+
+---------------------------------------
+Loading: C:\ORCADEXE\DRAFT.EXE
+With Parameters:  .\SMPOD6.SCH       
+---------------------------------------
+Draft - OrCAD/SDT 386+ v1.21 N    01-APR-95
+(C)Copyright 1991-1995 OrCAD, Inc. ALL RIGHTS RESERVED.
+Reading Configuration Data File: sdt.bcf
+Initial memory allocation: 2000K.
+
+Reading Library: .\SMPOD6.LIB
+OrCAD RealMode Interface Handler - Version    1.20x  02-Sep-94
+(C) Copyright 1992,1993,1994  OrCAD, Inc.  ALL RIGHTS RESERVED.
+
+
+Loading Printer Driver: "C:\ORCADESP\DRV\HPLASER4.DRV"
+HP LASERJET (300 dpi) (Letter Paper) Printer Driver  V4.20
+(C) Copyright 1987 OrCAD, Inc.  ALL RIGHTS RESERVED.

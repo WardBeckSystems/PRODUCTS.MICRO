@@ -1,0 +1,22 @@
+Removed Pin From Net: NetName=NetC2_2 Pin=C18-1
+Removed Pin From Net: NetName=GND Pin=C18-2
+Removed Pin From Net: NetName=NetC3_2 Pin=C19-1
+Removed Pin From Net: NetName=GND Pin=C19-2
+Removed Pin From Net: NetName=NetC8_2 Pin=C20-1
+Removed Pin From Net: NetName=GND Pin=C20-2
+Removed Pin From Net: NetName=NetC9_2 Pin=C21-1
+Removed Pin From Net: NetName=GND Pin=C21-2
+Change Component Comment : Designator=C23 Old Comment=100N New Comment=100N/50V
+Change Component Comment : Designator=C22 Old Comment=100N New Comment=100N/50V
+Change Component Comment : Designator=C17 Old Comment=100N New Comment=100N/50V
+Change Component Comment : Designator=C16 Old Comment=100N New Comment=100N/50V
+Added Component: Designator=Q2(dpak)
+Added Component: Designator=Q4(dpak)
+Added Pin To Net: NetName=NetD2_1 Pin=Q2-1
+Added Pin To Net: NetName=GND Pin=Q2-2
+Added Pin To Net: NetName=NetQ2_2 Pin=Q2-3
+Added Pin To Net: NetName=NetD4_1 Pin=Q4-1
+Added Pin To Net: NetName=GND Pin=Q4-2
+Added Pin To Net: NetName=NetQ4_2 Pin=Q4-3
+Change Net Name : Old Net Name=NetQ2_2 New Net Name=NetQ2_3
+Change Net Name : Old Net Name=NetQ4_2 New Net Name=NetQ4_3

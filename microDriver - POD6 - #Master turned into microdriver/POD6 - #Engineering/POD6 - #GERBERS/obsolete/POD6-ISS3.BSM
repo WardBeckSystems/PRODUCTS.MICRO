@@ -1,0 +1,436 @@
+G04*
+G04  File:            POD6-ISS3.BSM, Wed Dec 16 16:06:21 2009*
+G04  Source:          P-CAD 2002 PCB, Version 17.01.22, (H:\POD\POD6\POD6-ISS3.pcb)*
+G04  Format:          Gerber Format (RS-274-D), ASCII*
+G04*
+G04  Format Options:  Absolute Positioning*
+G04                   Leading-Zero Suppression*
+G04                   Scale Factor 1:1*
+G04                   NO Circular Interpolation*
+G04                   Inch Units*
+G04                   Numeric Format: 4.4 (XXXX.XXXX)*
+G04                   G54 NOT Used for Aperture Change*
+G04                   Apertures Embedded*
+G04*
+G04  File Options:    Offset = (0.0mil,0.0mil)*
+G04                   Drill Symbol Size = 80.0mil*
+G04                   No Pad/Via Holes*
+G04*
+G04  File Contents:   Pads*
+G04                   No Vias*
+G04                   No Designators*
+G04                   No Types*
+G04                   No Values*
+G04                   No Drill Symbols*
+G04                   Bot Mask*
+G04*
+%INPOD6-ISS3.BSM*%
+%ICAS*%
+%MOIN*%
+G04*
+G04  Aperture MACROs for general use --- invoked via D-code assignment *
+G04*
+G04  General MACRO for flashed round with rotation and/or offset hole *
+%AMROTOFFROUND*
+1,1,$1,0.0000,0.0000*
+1,0,$2,$3,$4*%
+G04*
+G04  General MACRO for flashed oval (obround) with rotation and/or offset hole *
+%AMROTOFFOVAL*
+21,1,$1,$2,0.0000,0.0000,$3*
+1,1,$4,$5,$6*
+1,1,$4,0-$5,0-$6*
+1,0,$7,$8,$9*%
+G04*
+G04  General MACRO for flashed oval (obround) with rotation and no hole *
+%AMROTOVALNOHOLE*
+21,1,$1,$2,0.0000,0.0000,$3*
+1,1,$4,$5,$6*
+1,1,$4,0-$5,0-$6*%
+G04*
+G04  General MACRO for flashed rectangle with rotation and/or offset hole *
+%AMROTOFFRECT*
+21,1,$1,$2,0.0000,0.0000,$3*
+1,0,$4,$5,$6*%
+G04*
+G04  General MACRO for flashed rectangle with rotation and no hole *
+%AMROTRECTNOHOLE*
+21,1,$1,$2,0.0000,0.0000,$3*%
+G04*
+G04  General MACRO for flashed rounded-rectangle *
+%AMROUNDRECT*
+21,1,$1,$2-$4,0.0000,0.0000,$3*
+21,1,$1-$4,$2,0.0000,0.0000,$3*
+1,1,$4,$5,$6*
+1,1,$4,$7,$8*
+1,1,$4,0-$5,0-$6*
+1,1,$4,0-$7,0-$8*
+1,0,$9,$10,$11*%
+G04*
+G04  General MACRO for flashed rounded-rectangle with rotation and no hole *
+%AMROUNDRECTNOHOLE*
+21,1,$1,$2-$4,0.0000,0.0000,$3*
+21,1,$1-$4,$2,0.0000,0.0000,$3*
+1,1,$4,$5,$6*
+1,1,$4,$7,$8*
+1,1,$4,0-$5,0-$6*
+1,1,$4,0-$7,0-$8*%
+G04*
+G04  General MACRO for flashed regular polygon *
+%AMREGPOLY*
+5,1,$1,0.0000,0.0000,$2,$3+$4*
+1,0,$5,$6,$7*%
+G04*
+G04  General MACRO for flashed regular polygon with no hole *
+%AMREGPOLYNOHOLE*
+5,1,$1,0.0000,0.0000,$2,$3+$4*%
+G04*
+G04  General MACRO for target *
+%AMTARGET*
+6,0,0,$1,$2,$3,4,$4,$5,$6*%
+G04*
+G04  General MACRO for mounting hole *
+%AMMTHOLE*
+1,1,$1,0,0*
+1,0,$2,0,0*
+$1=$1-$2*
+$1=$1/2*
+21,1,$2+$1,$3,0,0,$4*
+21,1,$3,$2+$1,0,0,$4*%
+G04*
+G04*
+G04  D10 : "Ellipse X10.0mil Y10.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Draw"*
+G04  Disc: OuterDia=0.0100*
+%ADD10C, 0.0100*%
+G04  D11 : "Ellipse X24.0mil Y24.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Draw"*
+G04  Disc: OuterDia=0.0240*
+%ADD11C, 0.0240*%
+G04  D12 : "Ellipse X5.0mil Y5.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Draw"*
+G04  Disc: OuterDia=0.0050*
+%ADD12C, 0.0050*%
+G04  D13 : "Ellipse X50.0mil Y50.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Draw"*
+G04  Disc: OuterDia=0.0500*
+%ADD13C, 0.0500*%
+G04  D14 : "Ellipse X8.0mil Y8.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Draw"*
+G04  Disc: OuterDia=0.0080*
+%ADD14C, 0.0080*%
+G04  D15 : "Ellipse X100.0mil Y100.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Disc: OuterDia=0.1000*
+%ADD15C, 0.1000*%
+G04  D16 : "Ellipse X115.0mil Y115.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Disc: OuterDia=0.1150*
+%ADD16C, 0.1150*%
+G04  D17 : "Ellipse X139.0mil Y139.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Disc: OuterDia=0.1390*
+%ADD17C, 0.1390*%
+G04  D18 : "Ellipse X200.0mil Y200.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Disc: OuterDia=0.2000*
+%ADD18C, 0.2000*%
+G04  D19 : "Ellipse X215.0mil Y215.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Disc: OuterDia=0.2150*
+%ADD19C, 0.2150*%
+G04  D20 : "Ellipse X74.0mil Y74.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Disc: OuterDia=0.0740*
+%ADD20C, 0.0740*%
+G04  D21 : "Ellipse X78.0mil Y78.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Disc: OuterDia=0.0780*
+%ADD21C, 0.0780*%
+G04  D22 : "Ellipse X89.0mil Y89.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Disc: OuterDia=0.0890*
+%ADD22C, 0.0890*%
+G04  D23 : "Ellipse X93.0mil Y93.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Disc: OuterDia=0.0930*
+%ADD23C, 0.0930*%
+G04  D24 : "Mounting Hole X124.0mil Y124.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Mounting Hole: Diameter=0.1240, Rotation=0.0, LineWidth=0.0050 *
+%ADD24MTHOLE, 0.1240 X0.1040 X0.0050 X0.0*%
+G04  D25 : "Oval X100.0mil Y50.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Obround: DimX=0.1000, DimY=0.0500, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000 *
+%ADD25O, 0.1000 X0.0500*%
+G04  D26 : "Oval X115.0mil Y65.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Obround: DimX=0.1150, DimY=0.0650, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000 *
+%ADD26O, 0.1150 X0.0650*%
+G04  D27 : "Oval X140.0mil Y70.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Obround: DimX=0.1400, DimY=0.0700, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000 *
+%ADD27O, 0.1400 X0.0700*%
+G04  D28 : "Oval X155.0mil Y85.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Obround: DimX=0.1550, DimY=0.0850, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000 *
+%ADD28O, 0.1550 X0.0850*%
+G04  D29 : "Oval X50.0mil Y100.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Obround: DimX=0.0500, DimY=0.1000, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000 *
+%ADD29O, 0.0500 X0.1000*%
+G04  D30 : "Oval X65.0mil Y115.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Obround: DimX=0.0650, DimY=0.1150, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000 *
+%ADD30O, 0.0650 X0.1150*%
+G04  D31 : "Rectangle X100.0mil Y50.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Rectangular: DimX=0.1000, DimY=0.0500, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000 *
+%ADD31R, 0.1000 X0.0500*%
+G04  D32 : "Rectangle X115.0mil Y65.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Rectangular: DimX=0.1150, DimY=0.0650, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000 *
+%ADD32R, 0.1150 X0.0650*%
+G04  D33 : "Rectangle X50.0mil Y100.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Rectangular: DimX=0.0500, DimY=0.1000, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000 *
+%ADD33R, 0.0500 X0.1000*%
+G04  D34 : "Rectangle X65.0mil Y115.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Rectangular: DimX=0.0650, DimY=0.1150, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000 *
+%ADD34R, 0.0650 X0.1150*%
+G04  D35 : "Rectangle X74.0mil Y74.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Square: Side=0.0740, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000*
+%ADD35R, 0.0740 X0.0740*%
+G04  D36 : "Rectangle X78.0mil Y78.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Square: Side=0.0780, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000*
+%ADD36R, 0.0780 X0.0780*%
+G04  D37 : "Rectangle X89.0mil Y89.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Square: Side=0.0890, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000*
+%ADD37R, 0.0890 X0.0890*%
+G04  D38 : "Rectangle X93.0mil Y93.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Square: Side=0.0930, Rotation=0.0, OffsetX=0.0000, OffsetY=0.0000, HoleDia=0.0000*
+%ADD38R, 0.0930 X0.0930*%
+G04  D39 : "Ellipse X50.0mil Y50.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Disc: OuterDia=0.0500*
+%ADD39C, 0.0500*%
+G04  D40 : "Ellipse X65.0mil Y65.0mil H0.0mil 0.0deg (0.0mil,0.0mil) Flash"*
+G04  Disc: OuterDia=0.0650*
+%ADD40C, 0.0650*%
+G04*
+%FSLAX44Y44*%
+%SFA1B1*%
+%OFA0.0000B0.0000*%
+G04*
+G70*
+G90*
+G01*
+D2*
+%LNBot Mask*%
+D22*
+X122370Y57620D3*
+Y58620D3*
+X118250Y62250D3*
+Y66250D3*
+X122000Y52620D3*
+Y56620D3*
+X122370Y60870D3*
+Y59870D3*
+D23*
+X113250Y61120D3*
+D38*
+Y57120D3*
+D28*
+X112000Y63370D3*
+Y65370D3*
+Y64370D3*
+D38*
+X116250Y61120D3*
+D23*
+Y57120D3*
+D22*
+X115250Y61120D3*
+Y57120D3*
+X119250Y61120D3*
+Y57120D3*
+X118250D3*
+Y61120D3*
+X122120Y65870D3*
+Y61870D3*
+X125250Y55740D3*
+X123250D3*
+X126370Y58500D3*
+D37*
+X127370D3*
+D22*
+X123250Y63750D3*
+X125250D3*
+X138250Y52740D3*
+X134250D3*
+Y51740D3*
+X138250D3*
+Y57740D3*
+X134250D3*
+X134500Y64240D3*
+X138500D3*
+X137250Y67120D3*
+X135250D3*
+D23*
+X103750Y52870D3*
+D38*
+X101750D3*
+X104500Y59750D3*
+D23*
+X102500D3*
+D38*
+X101620Y65250D3*
+D23*
+X103620D3*
+D22*
+X118250Y55870D3*
+Y51870D3*
+X119750D3*
+Y55870D3*
+D28*
+X112000Y53870D3*
+Y54870D3*
+Y52870D3*
+X114750Y53870D3*
+Y54870D3*
+Y52870D3*
+D17*
+X112000Y59120D3*
+D22*
+X119750Y62250D3*
+Y66250D3*
+D28*
+X114750Y64370D3*
+Y65370D3*
+Y63370D3*
+D22*
+X124750Y58500D3*
+D37*
+X123750D3*
+D30*
+X126000Y52250D3*
+X123000D3*
+X124000D3*
+X125000D3*
+X127000D3*
+D34*
+X128000D3*
+D26*
+X132250Y53740D3*
+Y54740D3*
+Y52740D3*
+X129250Y54740D3*
+D32*
+Y55740D3*
+D26*
+Y52740D3*
+X132250Y55740D3*
+X129250Y53740D3*
+D22*
+X130250Y57990D3*
+D37*
+X129250D3*
+D22*
+X123250Y56740D3*
+X127250D3*
+Y54740D3*
+X123250D3*
+D37*
+X129500Y65370D3*
+D22*
+X130500D3*
+X126250Y66500D3*
+D37*
+X127250D3*
+D22*
+X123250Y64750D3*
+X127250D3*
+Y62750D3*
+X123250D3*
+X136250Y55750D3*
+X138250D3*
+Y53740D3*
+X134250D3*
+X135250Y50750D3*
+X137250D3*
+D19*
+X140500Y51250D3*
+D22*
+X138250Y63240D3*
+X136250D3*
+X139000Y65240D3*
+X135000D3*
+D17*
+X140500Y67000D3*
+D38*
+X120250Y57120D3*
+D23*
+Y61120D3*
+D38*
+X117250D3*
+D23*
+Y57120D3*
+D22*
+X114250D3*
+Y61120D3*
+X124750Y61000D3*
+D37*
+X123750D3*
+D22*
+X126370D3*
+D37*
+X127370D3*
+D26*
+X132250Y61240D3*
+Y62240D3*
+Y60240D3*
+X129250Y62240D3*
+D32*
+Y63240D3*
+D26*
+Y60240D3*
+X132250Y63240D3*
+X129250Y61240D3*
+X140500Y54490D3*
+Y55490D3*
+Y57490D3*
+Y61490D3*
+Y58490D3*
+Y56490D3*
+Y62490D3*
+Y59490D3*
+D32*
+Y63490D3*
+D26*
+Y60490D3*
+D22*
+X106500Y52870D3*
+X110500D3*
+X135250Y55740D3*
+X134250D3*
+X110500Y54870D3*
+X106500D3*
+X138250Y61240D3*
+X134250D3*
+Y62240D3*
+X138250D3*
+X110500Y64500D3*
+X106500D3*
+X134250Y67120D3*
+X132250D3*
+X138250Y56750D3*
+X134250D3*
+X138250Y54750D3*
+X134250D3*
+X138250Y60240D3*
+X134250D3*
+Y59240D3*
+X138250D3*
+X133000Y57990D3*
+D37*
+X132000D3*
+D22*
+X106500Y53870D3*
+X110500D3*
+X134250Y50750D3*
+X132250D3*
+X134250Y63240D3*
+X135250D3*
+X106500Y65500D3*
+X110500D3*
+Y63500D3*
+X106500D3*
+D37*
+X132250Y65370D3*
+D22*
+X133250D3*
+D17*
+X101500Y59070D3*
+X106500D3*
+X108500D3*
+D16*
+X101500Y57120D3*
+X104500D3*
+X108500D3*
+Y61020D3*
+X104500D3*
+D02M02*

@@ -1,0 +1,11 @@
+Output: Generates pick and place files
+Type  : Pick Place
+From  : Project [POD6-ISS4.PrjPCB]
+   Generated File[Pick Place for POD6-ISS4-PANEL.txt]
+   Generated File[Pick Place for POD6-ISS4-PANEL.csv]
+
+
+Files Generated   : 2
+Documents Printed : 0
+
+Finished Output Generation At 1:22:04 PM On 2/2/2016

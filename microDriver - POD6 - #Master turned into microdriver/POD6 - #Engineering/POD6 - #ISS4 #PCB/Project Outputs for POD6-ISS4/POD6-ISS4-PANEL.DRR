@@ -1,0 +1,21 @@
+---------------------------------------------------------------------------
+NCDrill File Report For: POD6-ISS4-PANEL.PcbDoc   2/2/2016  1:20:51 PM
+---------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : POD6-ISS4-PANEL.TXT
+EIA File   : POD6-ISS4-PANEL.DRL
+
+Tool         Hole Size           Hole Type     Hole Count Plated       Tool Travel
+---------------------------------------------------------------------------
+T1        12mil (0.3048mm)         Round          450              385.15 Inch (9782.85 mm)
+T2        24mil (0.6096mm)         Round          48               321.49 Inch (8165.85 mm)
+T3        38mil (0.9652mm)         Round          132              330.12 Inch (8385.14 mm)
+T4        65mil (1.651mm)          Round          30               320.71 Inch (8146.03 mm)
+T5        125mil (3.175mm)         Round          6                309.76 Inch (7867.89 mm)
+T6        124mil (3.1496mm)        Round          18        NPTH   314.75 Inch (7994.65 mm)
+T7        125mil (3.175mm)         Round          18        NPTH   331.71 Inch (8425.49 mm)
+---------------------------------------------------------------------------
+Totals                                            702              2313.70 Inch (58767.89 mm)
+
+Total Processing Time (hh:mm:ss) : 00:00:00

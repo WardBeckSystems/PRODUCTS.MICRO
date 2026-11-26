@@ -1,0 +1,4 @@
+Added Component: Designator=JPH1(trs2)
+Added Pin To Net: NetName=NetC14_2 Pin=JPH1-R
+Added Pin To Net: NetName=GND Pin=JPH1-S
+Added Pin To Net: NetName=NetC7_2 Pin=JPH1-T

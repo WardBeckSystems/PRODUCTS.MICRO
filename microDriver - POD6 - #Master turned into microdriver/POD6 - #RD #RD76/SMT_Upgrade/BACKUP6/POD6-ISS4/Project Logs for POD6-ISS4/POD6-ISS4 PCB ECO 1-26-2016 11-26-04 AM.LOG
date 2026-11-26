@@ -1,0 +1,24 @@
+Removed Pin From Net: NetName=NetQ1_3 Pin=R33-1
+Removed Pin From Net: NetName=NetC6_1 Pin=R33-2
+Removed Pin From Net: NetName=NetC6_1 Pin=R34-1
+Removed Pin From Net: NetName=NetQ2_3 Pin=R34-2
+Removed Pin From Net: NetName=NetQ1_3 Pin=R35-1
+Removed Pin From Net: NetName=NetC6_1 Pin=R35-2
+Removed Pin From Net: NetName=NetC6_1 Pin=R36-1
+Removed Pin From Net: NetName=NetQ2_3 Pin=R36-2
+Removed Pin From Net: NetName=NetQ3_3 Pin=R37-1
+Removed Pin From Net: NetName=NetC13_1 Pin=R37-2
+Removed Pin From Net: NetName=NetC13_1 Pin=R38-1
+Removed Pin From Net: NetName=NetQ4_3 Pin=R38-2
+Removed Pin From Net: NetName=NetQ3_3 Pin=R39-1
+Removed Pin From Net: NetName=NetC13_1 Pin=R39-2
+Removed Pin From Net: NetName=NetC13_1 Pin=R40-1
+Removed Pin From Net: NetName=NetQ4_3 Pin=R40-2
+Change Component Footprint: Designator=R11 Old Footprint=2010 New Footprint=2512
+Change Component Footprint: Designator=R12 Old Footprint=2010 New Footprint=2512
+Change Component Footprint: Designator=R25 Old Footprint=2010 New Footprint=2512
+Change Component Footprint: Designator=R26 Old Footprint=2010 New Footprint=2512
+Change Component Comment : Designator=R26 Old Comment=30R New Comment=10R
+Change Component Comment : Designator=R25 Old Comment=30R New Comment=10R
+Change Component Comment : Designator=R12 Old Comment=30R New Comment=10R
+Change Component Comment : Designator=R11 Old Comment=30R New Comment=10R
