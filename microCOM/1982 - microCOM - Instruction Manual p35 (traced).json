@@ -1,0 +1,90 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1982 - microCOM - Instruction Manual.pdf",
+ "page": 35,
+ "version": 1,
+ "trace": "_traces/65a4e1d40e57fc0d-p35.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1415, 2000],
+  "mm": [305.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "35", "pages": "52"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 0.0, 305.5, 429.9],
+ "outlines": {
+  "line": {"rings": 1180, "straight": {"n": 12423, "mm": 15684.9}, "curved": {"n": 3280, "mm": 4109.4}},
+  "text": {"rings": 1055, "straight": {"n": 7013, "mm": 7123.0}, "curved": {"n": 2151, "mm": 3219.4}}
+ },
+ "circles": [
+  {"c": [100.5, 93.8], "r": 2.0, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [146.0, 101.0], "r": 1.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [190.8, 94.9], "r": 1.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [190.7, 114.0], "r": 1.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [159.4, 294.9], "r": 1.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [198.0, 227.9], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [28.9, 288.9], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [204.5, 285.4], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [198.1, 267.3], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [114.2, 192.8], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [269.2, 230.3], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [269.1, 280.0], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [172.3, 288.2], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [114.2, 206.0], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [35.5, 209.2], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [172.2, 196.7], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [256.3, 205.1], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [122.4, 121.1, 131.7, 178.4], "w": 9.3, "h": 57.3, "from": "ring"},
+  {"mm": [82.7, 120.5, 92.1, 177.9], "w": 9.4, "h": 57.4, "from": "ring"},
+  {"mm": [168.2, 122.2, 177.3, 177.7], "w": 9.1, "h": 55.5, "from": "ring"},
+  {"mm": [212.9, 121.8, 222.8, 177.0], "w": 9.9, "h": 55.3, "from": "ring"},
+  {"mm": [271.2, 121.6, 280.7, 176.8], "w": 9.5, "h": 55.3, "from": "ring"},
+  {"mm": [168.2, 109.7, 177.3, 121.3], "w": 9.1, "h": 11.7, "from": "ring"},
+  {"mm": [213.1, 109.2, 222.6, 120.9], "w": 9.5, "h": 11.7, "from": "ring"},
+  {"mm": [271.2, 109.0, 280.6, 120.7], "w": 9.4, "h": 11.7, "from": "ring"},
+  {"mm": [122.4, 108.0, 131.7, 120.3], "w": 9.3, "h": 12.3, "from": "ring"},
+  {"mm": [82.6, 107.5, 92.0, 119.8], "w": 9.3, "h": 12.3, "from": "ring"},
+  {"mm": [168.0, 65.8, 177.3, 108.8], "w": 9.2, "h": 43.0, "from": "ring"},
+  {"mm": [212.9, 65.2, 222.5, 108.4], "w": 9.7, "h": 43.2, "from": "ring"},
+  {"mm": [271.1, 65.0, 280.5, 108.2], "w": 9.3, "h": 43.2, "from": "ring"},
+  {"mm": [122.0, 65.6, 131.7, 107.1], "w": 9.7, "h": 41.5, "from": "ring"},
+  {"mm": [82.4, 65.0, 92.0, 106.7], "w": 9.6, "h": 41.7, "from": "ring"}
+ ],
+ "text": {
+  "words": 15,
+  "lines": [
+   {"mm": [245.9, 352.1, 258.9, 363.4], "text": "08"},
+   {"mm": [149.0, 298.4, 162.6, 314.0], "text": "82"},
+   {"mm": [64.6, 299.2, 78.2, 310.0], "text": "3 2"},
+   {"mm": [25.0, 276.6, 38.4, 286.9], "text": "49"},
+   {"mm": [252.2, 256.9, 273.1, 278.5], "text": "Iji"},
+   {"mm": [103.6, 229.9, 169.0, 272.6], "text": "VH 22"},
+   {"mm": [110.1, 258.0, 124.1, 271.9], "text": "22"},
+   {"mm": [265.1, 238.6, 279.2, 262.8], "text": "33"},
+   {"mm": [251.7, 235.8, 266.0, 258.8], "text": "Ji"},
+   {"mm": [200.4, 239.6, 214.4, 254.3], "text": "21"},
+   {"mm": [123.7, 224.1, 137.3, 247.4], "text": "Je"},
+   {"mm": [123.7, 200.8, 137.3, 225.7], "text": "Ji"},
+   {"mm": [187.8, 190.4, 207.3, 199.1], "text": "422"},
+   {"mm": [152.9, 45.8, 164.7, 52.2], "text": "9-6"}
+  ]
+ },
+ "dots": [{"c": [204.5, 292.6], "r": 1.3, "lines": 0}, {"c": [262.8, 224.0], "r": 1.2, "lines": 0}],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 306 × 432 mm, 1415 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–306 mm across, 0–430 mm up",
+  "- **Outlines:** line 1,180 rings, 12,423 straight (15,685 mm) / 3,280 curved (4,109 mm); text 1,055 rings, 7,013 straight (7,123 mm) / 2,151 curved (3,219 mm)",
+  "- **Circles and arcs:** 17 circles, 0 arcs; largest r 2.0 @ (100.5, 93.8), r 1.9 @ (146.0, 101.0), r 1.9 @ (190.8, 94.9), r 1.9 @ (190.7, 114.0)",
+  "- **Closed boxes:** 15",
+  "- **Dots (junctions):** 2",
+  "- **Words (OCR):** 15 in 14 lines: 08 · 82 · 3 2 · 49 · Iji · VH 22 · 22 · 33 · Ji · 21 · Je · Ji"
+ ]
+}

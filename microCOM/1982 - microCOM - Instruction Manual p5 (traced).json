@@ -1,0 +1,53 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1982 - microCOM - Instruction Manual.pdf",
+ "page": 5,
+ "version": 1,
+ "trace": "_traces/65a4e1d40e57fc0d-p5.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1415, 2000],
+  "mm": [305.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "5", "pages": "52"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 305.5, 419.7],
+ "outlines": {
+  "line": {"rings": 33, "straight": {"n": 1050, "mm": 2512.0}, "curved": {"n": 103, "mm": 163.9}},
+  "text": {"rings": 159, "straight": {"n": 1751, "mm": 2405.9}, "curved": {"n": 409, "mm": 754.6}},
+  "tb": {"rings": 2, "straight": {"n": 107, "mm": 271.1}, "curved": {"n": 9, "mm": 16.7}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 10,
+  "lines": [
+   {"mm": [111.6, 407.8, 266.0, 417.9], "text": "WARD-BECK SYSTEMS LTD_"},
+   {"mm": [46.9, 399.4, 263.6, 413.3], "text": "WBS 841 PROGRESS AVENUE, SCARBOROJGH, ONTARIO M1h2xa"},
+   {"mm": [112.1, 398.1, 160.6, 402.9], "text": "TeLeX: 065-25399"},
+   {"mm": [194.1, 397.5, 225.4, 402.3], "text": "TELEPHONE;"},
+   {"mm": [226.9, 397.5, 263.6, 402.7], "text": "416/438-6550"},
+   {"mm": [123.7, 248.7, 193.2, 263.4], "text": "MicroCOM"},
+   {"mm": [76.9, 229.9, 234.9, 247.7], "text": "Communication System"}
+  ]
+ },
+ "title_block": {
+  "mm": [40.8, 390.8, 246.8, 426.4],
+  "from": "title-block words (training set)",
+  "text": ["WARD-BECK SYSTEMS LTD_", "WBS 841 PROGRESS AVENUE, SCARBOROJGH, ONTARIO M1h2xa", "TeLeX: 065-25399", "TELEPHONE;", "416/438-6550"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 306 × 432 mm, 1415 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–306 mm across, 0–420 mm up",
+  "- **Outlines:** line 33 rings, 1,050 straight (2,512 mm) / 103 curved (164 mm); text 159 rings, 1,751 straight (2,406 mm) / 409 curved (755 mm); tb 2 rings, 107 straight (271 mm) / 9 curved (16.7 mm)",
+  "- **Words (OCR):** 10 in 7 lines: WARD-BECK SYSTEMS LTD_ · WBS 841 PROGRESS AVENUE, SCARBOROJGH, ONTARIO M1h2xa · TeLeX: 065-25399 · TELEPHONE; · 416/438-6550 · MicroCOM · Communication System",
+  "- **Title block:** (41, 391)–(247, 426) mm: WARD-BECK SYSTEMS LTD_ · WBS 841 PROGRESS AVENUE, SCARBOROJGH, ONTARIO M1h2xa · TeLeX: 065-25399 · TELEPHONE; · 416/438-6550"
+ ]
+}

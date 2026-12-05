@@ -1,0 +1,64 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1982 - microCOM - Instruction Manual.pdf",
+ "page": 10,
+ "version": 1,
+ "trace": "_traces/65a4e1d40e57fc0d-p10.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1415, 2000],
+  "mm": [305.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "10", "pages": "52"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 305.5, 416.3],
+ "outlines": {
+  "line": {"rings": 591, "straight": {"n": 6876, "mm": 10782.9}, "curved": {"n": 1189, "mm": 1743.6}},
+  "text": {"rings": 253, "straight": {"n": 1974, "mm": 2177.4}, "curved": {"n": 581, "mm": 870.5}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 35,
+  "lines": [
+   {"mm": [27.0, 410.2, 134.3, 417.2], "text": "WAAD-BECK SYSTEMS LTD_"},
+   {"mm": [123.1, 369.6, 193.2, 376.1], "text": "SYSTEMS DESCRIPTION"},
+   {"mm": [108.0, 356.9, 209.4, 363.8], "text": "MicroCoM Communication System"},
+   {"mm": [40.4, 330.5, 134.7, 339.2], "text": "Figure below lustrates"},
+   {"mm": [149.0, 331.4, 172.3, 338.4], "text": "typical"},
+   {"mm": [177.0, 331.4, 241.2, 338.5], "text": "audio path in the"},
+   {"mm": [245.7, 332.1, 275.5, 338.5], "text": "MicroCoM"},
+   {"mm": [41.2, 325.6, 65.8, 332.1], "text": "system ."},
+   {"mm": [87.2, 216.1, 98.0, 220.4], "text": "H770"},
+   {"mm": [78.6, 211.8, 106.4, 216.8], "text": "DUAD BUFFER"},
+   {"mm": [80.7, 208.1, 104.1, 212.4], "text": "AMPL ifieR"},
+   {"mm": [164.9, 206.0, 175.1, 210.3], "text": "4F7D"},
+   {"mm": [161.1, 199.5, 178.3, 205.0], "text": "btrIX"},
+   {"mm": [163.9, 194.5, 178.3, 199.3], "text": "Block|"},
+   {"mm": [49.9, 183.7, 72.5, 188.5], "text": "INPUT Bus"},
+   {"mm": [60.2, 187.0, 66.1, 190.8], "text": "IP="},
+   {"mm": [163.9, 159.6, 176.4, 163.9], "text": "M7248"},
+   {"mm": [91.5, 143.4, 124.4, 147.7], "text": "Frok OPTIONAL"},
+   {"mm": [94.1, 139.5, 121.1, 144.3], "text": "MaTRIX TeST"},
+   {"mm": [160.0, 126.1, 175.1, 130.4], "text": "OUTPUT"},
+   {"mm": [163.9, 122.8, 171.9, 126.7], "text": "BL"},
+   {"mm": [139.9, 65.8, 161.9, 72.8], "text": "Figure"},
+   {"mm": [151.8, 37.8, 163.0, 44.3], "text": "2-2"}
+  ]
+ },
+ "title_block": {"mm": [20.9, 361.1, 156.2, 425.8], "from": "title-block words (training set)", "text": ["WAAD-BECK SYSTEMS LTD_"]},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 306 × 432 mm, 1415 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–306 mm across, 0–416 mm up",
+  "- **Outlines:** line 591 rings, 6,876 straight (10,783 mm) / 1,189 curved (1,744 mm); text 253 rings, 1,974 straight (2,177 mm) / 581 curved (870 mm)",
+  "- **Words (OCR):** 35 in 23 lines: WAAD-BECK SYSTEMS LTD_ · SYSTEMS DESCRIPTION · MicroCoM Communication System · Figure below lustrates · typical · audio path in the · MicroCoM · system . · H770 · DUAD BUFFER · AMPL ifieR · 4F7D",
+  "- **Title block:** (21, 361)–(156, 426) mm: WAAD-BECK SYSTEMS LTD_"
+ ]
+}

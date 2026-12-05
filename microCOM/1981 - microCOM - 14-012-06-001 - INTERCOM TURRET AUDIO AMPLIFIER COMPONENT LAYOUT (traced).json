@@ -1,0 +1,73 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1981 - microCOM - 14-012-06-001 - INTERCOM TURRET AUDIO AMPLIFIER COMPONENT LAYOUT.jpg",
+ "version": 1,
+ "trace": "_traces/7ad5fe434ed16212.svg",
+ "sheet": {
+  "number": "14-012-06-001",
+  "title": "Intercom Turret Audio Amplifier Component Layout",
+  "dtype": "06",
+  "type": "component layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 90,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [2.1, 0.4, 430.3, 288.2],
+ "outlines": {
+  "line": {"rings": 2852, "straight": {"n": 15839, "mm": 16620.4}, "curved": {"n": 5052, "mm": 4894.1}},
+  "text": {"rings": 327, "straight": {"n": 2033, "mm": 1647.9}, "curved": {"n": 622, "mm": 618.7}}
+ },
+ "circles": [
+  {"c": [238.5, 223.4], "r": 4.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 1.1},
+  {"c": [254.4, 193.0], "r": 3.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [240.8, 88.0], "r": 3.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [240.9, 77.4], "r": 3.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [236.4, 182.5], "r": 3.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [151.9, 104.2], "r": 2.8, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.5},
+  {"c": [125.7, 104.3], "r": 2.8, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [138.9, 62.9], "r": 2.8, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [139.1, 167.3], "r": 2.7, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.3},
+  {"c": [275.7, 132.8], "r": 2.2, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.9},
+  {"c": [238.7, 132.9], "r": 2.2, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.9},
+  {"c": [263.3, 132.9], "r": 2.2, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.9},
+  {"c": [288.1, 133.0], "r": 2.1, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.9},
+  {"c": [250.9, 133.0], "r": 2.1, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.9},
+  {"c": [182.2, 217.3], "r": 1.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [113.9, 52.3], "r": 1.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [283.7, 52.3], "r": 1.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [273.7, 211.3], "r": 1.3, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [284.5, 215.0], "r": 0.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [179.3, 90.2], "r": 0.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [177.3, 205.1, 187.4, 212.9], "w": 10.1, "h": 7.8, "from": "ring"},
+  {"mm": [119.6, 58.1, 161.5, 209.7], "w": 41.9, "h": 151.6, "from": "ring"},
+  {"mm": [271.3, 181.4, 289.1, 193.4], "w": 17.8, "h": 12.1, "from": "ring"},
+  {"mm": [239.4, 155.0, 258.4, 162.6], "w": 19.0, "h": 7.6, "from": "ring"},
+  {"mm": [104.5, 119.2, 115.3, 148.3], "w": 10.8, "h": 29.1, "from": "ring"},
+  {"mm": [224.3, 127.4, 229.3, 137.5], "w": 5.0, "h": 10.1, "from": "ring"},
+  {"mm": [225.2, 129.3, 228.0, 135.4], "w": 2.8, "h": 6.0, "from": "ring"},
+  {"mm": [124.4, 103.0, 127.2, 105.8], "w": 2.8, "h": 2.8, "from": "ring"},
+  {"mm": [137.5, 61.5, 140.3, 64.3], "w": 2.8, "h": 2.8, "from": "ring"},
+  {"mm": [171.0, 47.1, 175.4, 49.9], "w": 4.4, "h": 2.8, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [
+  {"c": [215.3, 182.4], "r": 1.0, "lines": 0},
+  {"c": [132.8, 156.1], "r": 0.7, "lines": 0},
+  {"c": [128.4, 141.2], "r": 0.7, "lines": 0},
+  {"c": [188.7, 136.0], "r": 0.7, "lines": 0},
+  {"c": [212.5, 72.1], "r": 0.7, "lines": 0}
+ ],
+ "summary": [
+  "- **Sheet:** component layout 14-012-06-001, size B (assumed) 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px), turned 90°",
+  "- **Ink extent:** 2–430 mm across, 0–288 mm up",
+  "- **Outlines:** line 2,852 rings, 15,839 straight (16,620 mm) / 5,052 curved (4,894 mm); text 327 rings, 2,033 straight (1,648 mm) / 622 curved (619 mm)",
+  "- **Circles and arcs:** 20 circles, 0 arcs; largest r 4.6 @ (238.5, 223.4), r 3.5 @ (254.4, 193.0), r 3.5 @ (240.8, 88.0), r 3.5 @ (240.9, 77.4)",
+  "- **Closed boxes:** 10",
+  "- **Dots (junctions):** 5"
+ ]
+}

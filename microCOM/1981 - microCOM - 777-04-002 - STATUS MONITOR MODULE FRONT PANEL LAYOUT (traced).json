@@ -1,0 +1,53 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1981 - microCOM - 777-04-002 - STATUS MONITOR MODULE FRONT PANEL LAYOUT.jpg",
+ "version": 1,
+ "trace": "_traces/767bed28b43637b9.svg",
+ "sheet": {
+  "number": "777-04-002",
+  "title": "Status Monitor Module Front Panel Layout",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 90,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [2.7, 4.3, 426.8, 287.1],
+ "outlines": {
+  "line": {"rings": 555, "straight": {"n": 3958, "mm": 6334.1}, "curved": {"n": 1122, "mm": 1457.7}},
+  "text": {"rings": 61, "straight": {"n": 431, "mm": 531.2}, "curved": {"n": 116, "mm": 176.9}}
+ },
+ "circles": [
+  {"c": [261.0, 72.7], "r": 2.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [272.6, 149.2], "r": 2.4, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [176.1, 148.7], "r": 2.3, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.3},
+  {"c": [259.9, 224.9], "r": 2.3, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [188.1, 224.7], "r": 2.3, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.3},
+  {"c": [188.6, 72.4], "r": 2.3, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [175.8, 205.9], "r": 2.3, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.3},
+  {"c": [176.3, 91.5], "r": 2.3, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.3},
+  {"c": [272.8, 91.8], "r": 2.2, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [381.8, 23.0], "r": 1.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [169.5, 69.1, 278.9, 228.2], "w": 109.4, "h": 159.1, "from": "ring"},
+  {"mm": [180.7, 166.0, 216.5, 200.8], "w": 35.9, "h": 34.8, "from": "ring"},
+  {"mm": [357.5, 36.7, 362.5, 39.9], "w": 5.0, "h": 3.2, "from": "ring"},
+  {"mm": [380.6, 37.1, 383.7, 39.7], "w": 3.0, "h": 2.6, "from": "ring"},
+  {"mm": [383.9, 37.4, 387.2, 39.7], "w": 3.3, "h": 2.4, "from": "ring"},
+  {"mm": [347.2, 7.6, 349.8, 10.6], "w": 2.6, "h": 3.1, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [{"c": [230.4, 105.8], "r": 0.9, "lines": 0}, {"c": [424.7, 39.0], "r": 1.5, "lines": 0}],
+ "summary": [
+  "- **Sheet:** layout 777-04-002, size B (assumed) 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px), turned 90°",
+  "- **Ink extent:** 3–427 mm across, 4–287 mm up",
+  "- **Outlines:** line 555 rings, 3,958 straight (6,334 mm) / 1,122 curved (1,458 mm); text 61 rings, 431 straight (531 mm) / 116 curved (177 mm)",
+  "- **Circles and arcs:** 10 circles, 0 arcs; largest r 2.5 @ (261.0, 72.7), r 2.4 @ (272.6, 149.2), r 2.3 @ (176.1, 148.7), r 2.3 @ (259.9, 224.9)",
+  "- **Closed boxes:** 6",
+  "- **Dots (junctions):** 2"
+ ]
+}

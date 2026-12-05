@@ -1,0 +1,55 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1982 - microCOM - Instruction Manual.pdf",
+ "page": 42,
+ "version": 1,
+ "trace": "_traces/65a4e1d40e57fc0d-p42.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1415, 2000],
+  "mm": [305.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "42", "pages": "52"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 305.5, 414.7],
+ "outlines": {
+  "line": {"rings": 34, "straight": {"n": 804, "mm": 2536.5}, "curved": {"n": 77, "mm": 116.0}},
+  "text": {"rings": 162, "straight": {"n": 1731, "mm": 2445.2}, "curved": {"n": 422, "mm": 776.9}},
+  "tb": {"rings": 2, "straight": {"n": 104, "mm": 271.7}, "curved": {"n": 8, "mm": 15.0}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 16,
+  "lines": [
+   {"mm": [112.5, 405.0, 266.0, 414.6], "text": "WARD-BECK SYSTEMS LTD_"},
+   {"mm": [47.9, 395.3, 263.2, 410.6], "text": "WBS 841 PROCRESS AVENUE SCARBOROUGH, 416/438-6550"},
+   {"mm": [217.2, 400.7, 238.8, 405.5], "text": "ONTARIO"},
+   {"mm": [240.9, 400.7, 263.0, 406.2], "text": "M1H2x4"},
+   {"mm": [111.4, 395.3, 160.6, 400.6], "text": "TELeX 065-25399"},
+   {"mm": [194.1, 395.3, 225.4, 400.1], "text": "TELEPHONE:"},
+   {"mm": [143.6, 250.9, 172.7, 264.3], "text": "NTC"},
+   {"mm": [112.9, 231.9, 202.7, 248.2], "text": "CROSSPOINT"},
+   {"mm": [105.8, 214.8, 208.8, 228.7], "text": "PROGRAMMING"}
+  ]
+ },
+ "title_block": {
+  "mm": [41.9, 389.1, 246.8, 423.4],
+  "from": "title-block words (training set)",
+  "text": ["WARD-BECK SYSTEMS LTD_", "WBS 841 PROCRESS AVENUE SCARBOROUGH, 416/438-6550", "ONTARIO", "TELeX 065-25399", "TELEPHONE:"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 306 × 432 mm, 1415 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–306 mm across, 0–415 mm up",
+  "- **Outlines:** line 34 rings, 804 straight (2,536 mm) / 77 curved (116 mm); text 162 rings, 1,731 straight (2,445 mm) / 422 curved (777 mm); tb 2 rings, 104 straight (272 mm) / 8 curved (15.0 mm)",
+  "- **Words (OCR):** 16 in 9 lines: WARD-BECK SYSTEMS LTD_ · WBS 841 PROCRESS AVENUE SCARBOROUGH, 416/438-6550 · ONTARIO · M1H2x4 · TELeX 065-25399 · TELEPHONE: · NTC · CROSSPOINT · PROGRAMMING",
+  "- **Title block:** (42, 389)–(247, 423) mm: WARD-BECK SYSTEMS LTD_ · WBS 841 PROCRESS AVENUE SCARBOROUGH, 416/438-6550 · ONTARIO · TELeX 065-25399 · TELEPHONE:"
+ ]
+}

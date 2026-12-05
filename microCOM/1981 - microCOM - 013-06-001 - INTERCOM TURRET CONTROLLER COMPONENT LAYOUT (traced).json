@@ -1,0 +1,59 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1981 - microCOM - 013-06-001 - INTERCOM TURRET CONTROLLER COMPONENT LAYOUT.jpg",
+ "version": 1,
+ "trace": "_traces/ee65d1603372729e.svg",
+ "sheet": {
+  "number": "013-06-001",
+  "title": "Intercom Turret Controller Component Layout",
+  "dtype": "06",
+  "type": "component layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 90,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [2.3, 0.2, 431.8, 288.2],
+ "outlines": {
+  "line": {"rings": 1315, "straight": {"n": 9537, "mm": 15268.8}, "curved": {"n": 2915, "mm": 2761.9}},
+  "text": {"rings": 163, "straight": {"n": 1019, "mm": 875.6}, "curved": {"n": 394, "mm": 421.2}}
+ },
+ "circles": [
+  {"c": [396.5, 23.9], "r": 1.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [115.8, 44.3], "r": 1.5, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [305.4, 45.0], "r": 1.5, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4}
+ ],
+ "boxes": [
+  {"mm": [296.9, 230.6, 301.2, 233.6], "w": 4.3, "h": 3.0, "from": "ring"},
+  {"mm": [120.3, 206.8, 139.0, 214.2], "w": 18.8, "h": 7.4, "from": "ring"},
+  {"mm": [120.0, 161.7, 137.1, 172.9], "w": 17.1, "h": 11.2, "from": "ring"},
+  {"mm": [145.1, 163.7, 162.1, 171.2], "w": 17.1, "h": 7.6, "from": "ring"},
+  {"mm": [145.1, 135.6, 162.1, 146.8], "w": 17.1, "h": 11.2, "from": "ring"},
+  {"mm": [260.4, 113.6, 279.4, 125.0], "w": 19.0, "h": 11.4, "from": "ring"},
+  {"mm": [120.3, 92.4, 137.3, 103.6], "w": 17.1, "h": 11.2, "from": "ring"},
+  {"mm": [228.6, 69.1, 280.3, 88.4], "w": 51.7, "h": 19.3, "from": "ring"},
+  {"mm": [147.7, 69.1, 198.8, 88.1], "w": 51.2, "h": 19.0, "from": "ring"},
+  {"mm": [229.1, 70.8, 279.8, 86.6], "w": 50.7, "h": 15.9, "from": "ring"},
+  {"mm": [120.7, 63.9, 136.3, 80.7], "w": 15.6, "h": 16.8, "from": "ring"},
+  {"mm": [223.7, 50.7, 243.1, 62.0], "w": 19.4, "h": 11.2, "from": "ring"},
+  {"mm": [386.7, 39.1, 389.7, 41.5], "w": 3.0, "h": 2.4, "from": "ring"},
+  {"mm": [238.8, 34.8, 240.9, 38.4], "w": 2.2, "h": 3.7, "from": "ring"},
+  {"mm": [244.0, 35.0, 246.1, 38.4], "w": 2.2, "h": 3.5, "from": "ring"},
+  {"mm": [246.6, 35.0, 248.7, 38.4], "w": 2.2, "h": 3.5, "from": "ring"},
+  {"mm": [249.1, 35.0, 251.3, 38.4], "w": 2.2, "h": 3.5, "from": "ring"},
+  {"mm": [270.3, 34.9, 272.5, 38.4], "w": 2.2, "h": 3.5, "from": "ring"},
+  {"mm": [233.6, 34.8, 235.8, 38.2], "w": 2.2, "h": 3.5, "from": "ring"},
+  {"mm": [236.2, 34.8, 238.4, 38.2], "w": 2.2, "h": 3.5, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** component layout 013-06-001, size B (assumed) 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px), turned 90°",
+  "- **Ink extent:** 2–432 mm across, 0–288 mm up",
+  "- **Outlines:** line 1,315 rings, 9,537 straight (15,269 mm) / 2,915 curved (2,762 mm); text 163 rings, 1,019 straight (876 mm) / 394 curved (421 mm)",
+  "- **Circles and arcs:** 3 circles, 0 arcs; largest r 1.6 @ (396.5, 23.9), r 1.5 @ (115.8, 44.3), r 1.5 @ (305.4, 45.0)",
+  "- **Closed boxes:** 20"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1982 - microCOM - Instruction Manual.pdf",
+ "page": 52,
+ "version": 1,
+ "trace": "_traces/65a4e1d40e57fc0d-p52.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1415, 2000],
+  "mm": [305.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "52", "pages": "52"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.3, 0.0, 305.6, 418.4],
+ "outlines": {
+  "line": {"rings": 14, "straight": {"n": 803, "mm": 2441.7}, "curved": {"n": 59, "mm": 92.4}},
+  "text": {"rings": 287, "straight": {"n": 2172, "mm": 2546.9}, "curved": {"n": 634, "mm": 964.2}},
+  "tb": {"rings": 12, "straight": {"n": 86, "mm": 144.6}, "curved": {"n": 17, "mm": 22.7}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 35,
+  "lines": [
+   {"mm": [27.6, 412.2, 134.9, 419.6], "text": "WAAD-BECK SysTeMs LTD."},
+   {"mm": [119.2, 372.2, 193.2, 378.7], "text": "PROGRAMMING SUMMARY"},
+   {"mm": [55.7, 347.6, 97.6, 353.6], "text": "M777A Status"},
+   {"mm": [100.0, 347.2, 123.7, 353.6], "text": "Monitor"},
+   {"mm": [74.7, 334.2, 93.3, 341.4], "text": "Table"},
+   {"mm": [115.7, 334.6, 134.9, 341.1], "text": "STATA"},
+   {"mm": [161.7, 334.6, 179.0, 340.6], "text": "Issue"},
+   {"mm": [181.4, 334.6, 188.3, 341.1], "text": "01"},
+   {"mm": [116.4, 322.3, 137.1, 328.3], "text": "EPROM"},
+   {"mm": [139.5, 321.9, 199.5, 328.4], "text": "#50-086 (Disk #25 )"},
+   {"mm": [56.1, 308.3, 146.4, 316.1], "text": "M7720 Power Supply Monitor"},
+   {"mm": [148.8, 309.2, 176.4, 315.6], "text": "Terminal"},
+   {"mm": [74.7, 295.6, 133.2, 303.5], "text": "Program: MNTR"},
+   {"mm": [161.7, 296.9, 179.0, 302.9], "text": "Issue"},
+   {"mm": [181.8, 296.9, 189.1, 303.3], "text": "10"},
+   {"mm": [116.4, 283.7, 199.9, 291.3], "text": "EPROM #50-102 (Disk #33)"},
+   {"mm": [74.9, 271.6, 93.1, 278.1], "text": "Table"},
+   {"mm": [116.4, 271.6, 140.6, 278.1], "text": "LMTNTC"},
+   {"mm": [161.3, 271.2, 188.7, 277.9], "text": "Issue 04"},
+   {"mm": [116.4, 258.9, 199.5, 265.3], "text": "EPROM #50-104 (Disk #42)"},
+   {"mm": [150.3, 38.6, 161.1, 44.6], "text": "5-4"}
+  ]
+ },
+ "title_block": {
+  "mm": [21.5, 262.6, 185.0, 428.1],
+  "from": "title-block words (training set)",
+  "text": [
+   "WAAD-BECK SysTeMs LTD.",
+   "PROGRAMMING SUMMARY",
+   "M777A Status",
+   "Monitor",
+   "Table",
+   "STATA",
+   "Issue",
+   "01",
+   "EPROM",
+   "#50-086 (Disk #25 )",
+   "M7720 Power Supply Monitor",
+   "Terminal",
+   "Program: MNTR",
+   "Issue",
+   "EPROM #50-102 (Disk #33)",
+   "Table",
+   "LMTNTC",
+   "Issue 04"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 306 × 432 mm, 1415 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–306 mm across, 0–418 mm up",
+  "- **Outlines:** line 14 rings, 803 straight (2,442 mm) / 59 curved (92.4 mm); text 287 rings, 2,172 straight (2,547 mm) / 634 curved (964 mm); tb 12 rings, 86 straight (145 mm) / 17 curved (22.7 mm)",
+  "- **Words (OCR):** 35 in 21 lines: WAAD-BECK SysTeMs LTD. · PROGRAMMING SUMMARY · M777A Status · Monitor · Table · STATA · Issue · 01 · EPROM · #50-086 (Disk #25 ) · M7720 Power Supply Monitor · Terminal",
+  "- **Title block:** (22, 263)–(185, 428) mm: WAAD-BECK SysTeMs LTD. · PROGRAMMING SUMMARY · M777A Status · Monitor · Table · STATA · Issue · 01 · EPROM · #50-086 (Disk #25 ) · M7720 Power Supply Monitor · Terminal · Program: MNTR · Issue · EPROM"
+ ]
+}

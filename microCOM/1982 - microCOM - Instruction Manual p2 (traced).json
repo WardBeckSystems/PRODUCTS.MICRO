@@ -1,0 +1,62 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1982 - microCOM - Instruction Manual.pdf",
+ "page": 2,
+ "version": 1,
+ "trace": "_traces/65a4e1d40e57fc0d-p2.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1415, 2000],
+  "mm": [305.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "2", "pages": "52"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 305.5, 423.2],
+ "outlines": {
+  "line": {"rings": 43, "straight": {"n": 1066, "mm": 2489.4}, "curved": {"n": 129, "mm": 201.2}},
+  "text": {"rings": 170, "straight": {"n": 1892, "mm": 2704.6}, "curved": {"n": 384, "mm": 654.8}},
+  "tb": {"rings": 4, "straight": {"n": 103, "mm": 274.5}, "curved": {"n": 8, "mm": 16.0}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 14,
+  "lines": [
+   {"mm": [110.8, 406.3, 264.5, 415.0], "text": "WAAD-BECK SYSTEMS LTD_"},
+   {"mm": [46.4, 398.3, 213.5, 411.3], "text": "WBS 641 PROGRESS AVENUE, SCARBOAOUGH_"},
+   {"mm": [215.3, 401.4, 262.1, 406.4], "text": "ONTARIO M1H 2x4"},
+   {"mm": [110.3, 396.0, 158.9, 400.7], "text": "TELEX O65-25339"},
+   {"mm": [192.2, 396.0, 262.1, 401.2], "text": "TELEPHONE: 416.1436-6550"},
+   {"mm": [101.5, 246.3, 207.3, 261.2], "text": "WBS MicroCOM"},
+   {"mm": [106.4, 229.9, 202.7, 246.2], "text": "INSTRUCTION"},
+   {"mm": [124.1, 217.2, 181.8, 230.1], "text": "MANUAL"}
+  ]
+ },
+ "title_block": {
+  "mm": [40.3, 237.7, 245.2, 423.7],
+  "from": "title-block words (training set)",
+  "text": [
+   "WAAD-BECK SYSTEMS LTD_",
+   "WBS 641 PROGRESS AVENUE, SCARBOAOUGH_",
+   "ONTARIO M1H 2x4",
+   "TELEX O65-25339",
+   "TELEPHONE: 416.1436-6550",
+   "WBS MicroCOM",
+   "INSTRUCTION"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 306 × 432 mm, 1415 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–306 mm across, 0–423 mm up",
+  "- **Outlines:** line 43 rings, 1,066 straight (2,489 mm) / 129 curved (201 mm); text 170 rings, 1,892 straight (2,705 mm) / 384 curved (655 mm); tb 4 rings, 103 straight (274 mm) / 8 curved (16.0 mm)",
+  "- **Words (OCR):** 14 in 8 lines: WAAD-BECK SYSTEMS LTD_ · WBS 641 PROGRESS AVENUE, SCARBOAOUGH_ · ONTARIO M1H 2x4 · TELEX O65-25339 · TELEPHONE: 416.1436-6550 · WBS MicroCOM · INSTRUCTION · MANUAL",
+  "- **Title block:** (40, 238)–(245, 424) mm: WAAD-BECK SYSTEMS LTD_ · WBS 641 PROGRESS AVENUE, SCARBOAOUGH_ · ONTARIO M1H 2x4 · TELEX O65-25339 · TELEPHONE: 416.1436-6550 · WBS MicroCOM · INSTRUCTION"
+ ]
+}

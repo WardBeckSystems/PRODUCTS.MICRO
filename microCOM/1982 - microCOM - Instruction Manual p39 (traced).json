@@ -1,0 +1,64 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1982 - microCOM - Instruction Manual.pdf",
+ "page": 39,
+ "version": 1,
+ "trace": "_traces/65a4e1d40e57fc0d-p39.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1415, 2000],
+  "mm": [305.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "39", "pages": "52"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 305.6, 429.4],
+ "outlines": {
+  "line": {"rings": 768, "straight": {"n": 8474, "mm": 11620.4}, "curved": {"n": 2086, "mm": 2879.8}},
+  "text": {"rings": 717, "straight": {"n": 5020, "mm": 5092.2}, "curved": {"n": 1501, "mm": 2200.0}}
+ },
+ "circles": [
+  {"c": [75.9, 72.0], "r": 1.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [82.2, 292.2], "r": 1.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [83.1, 223.3], "r": 1.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [43.1, 302.0], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [50.8, 227.1], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [82.6, 262.7], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [150.2, 219.1], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [188.9, 237.7], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [41.9, 292.3, 45.6, 294.5], "w": 3.7, "h": 2.2, "from": "ring"},
+  {"mm": [194.5, 208.8, 197.1, 210.9], "w": 2.6, "h": 2.2, "from": "ring"},
+  {"mm": [240.3, 67.7, 250.2, 124.1], "w": 9.9, "h": 56.4, "from": "ring"},
+  {"mm": [199.1, 67.4, 208.8, 123.5], "w": 9.7, "h": 56.1, "from": "ring"},
+  {"mm": [145.1, 66.9, 154.9, 123.3], "w": 9.8, "h": 56.3, "from": "ring"},
+  {"mm": [97.4, 66.1, 106.7, 122.0], "w": 9.2, "h": 55.9, "from": "ring"},
+  {"mm": [57.2, 65.0, 66.3, 121.1], "w": 9.1, "h": 56.1, "from": "ring"}
+ ],
+ "text": {
+  "words": 6,
+  "lines": [
+   {"mm": [125.9, 267.3, 139.9, 281.2], "text": "g3"},
+   {"mm": [193.9, 219.8, 204.7, 227.9], "text": "8 g"},
+   {"mm": [133.9, 209.9, 146.8, 223.3], "text": "43"},
+   {"mm": [125.9, 189.6, 161.5, 216.4], "text": "HhX"},
+   {"mm": [163.9, 65.6, 181.6, 86.7], "text": "11"},
+   {"mm": [152.4, 47.3, 166.9, 52.6], "text": "9-10"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 306 × 432 mm, 1415 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–306 mm across, 0–429 mm up",
+  "- **Outlines:** line 768 rings, 8,474 straight (11,620 mm) / 2,086 curved (2,880 mm); text 717 rings, 5,020 straight (5,092 mm) / 1,501 curved (2,200 mm)",
+  "- **Circles and arcs:** 8 circles, 0 arcs; largest r 1.9 @ (75.9, 72.0), r 1.5 @ (82.2, 292.2), r 1.5 @ (83.1, 223.3), r 1.4 @ (43.1, 302.0)",
+  "- **Closed boxes:** 7",
+  "- **Words (OCR):** 6 in 6 lines: g3 · 8 g · 43 · HhX · 11 · 9-10"
+ ]
+}

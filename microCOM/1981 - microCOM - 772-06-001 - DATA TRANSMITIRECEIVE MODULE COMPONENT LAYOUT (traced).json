@@ -1,0 +1,55 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1981 - microCOM - 772-06-001 - DATA TRANSMITIRECEIVE MODULE COMPONENT LAYOUT.jpg",
+ "version": 1,
+ "trace": "_traces/bc6a47481d0f1b25.svg",
+ "sheet": {
+  "number": "772-06-001",
+  "title": "Data Transmitireceive Module Component Layout",
+  "dtype": "06",
+  "type": "component layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 90,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [1.9, 0.0, 428.6, 287.6],
+ "outlines": {
+  "line": {"rings": 1667, "straight": {"n": 10606, "mm": 14782.5}, "curved": {"n": 3339, "mm": 3148.3}},
+  "text": {"rings": 107, "straight": {"n": 727, "mm": 716.1}, "curved": {"n": 202, "mm": 232.0}}
+ },
+ "circles": [
+  {"c": [316.0, 91.2], "r": 3.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [37.6, 175.5], "r": 3.5, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.9},
+  {"c": [37.9, 128.5], "r": 2.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [47.6, 152.0], "r": 2.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [37.4, 175.3], "r": 1.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [218.9, 186.0], "r": 0.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [149.4, 169.3], "r": 0.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [43.1, 187.4], "r": 0.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [32.4, 186.5, 44.1, 204.5], "w": 11.7, "h": 17.9, "from": "ring"},
+  {"mm": [126.9, 183.7, 145.9, 191.5], "w": 19.0, "h": 7.8, "from": "ring"},
+  {"mm": [43.2, 161.9, 47.5, 174.7], "w": 4.3, "h": 12.7, "from": "ring"},
+  {"mm": [49.9, 161.9, 54.0, 174.7], "w": 4.1, "h": 12.8, "from": "ring"},
+  {"mm": [56.6, 161.9, 60.9, 174.7], "w": 4.3, "h": 12.7, "from": "ring"},
+  {"mm": [52.0, 146.8, 59.6, 157.0], "w": 7.6, "h": 10.1, "from": "ring"},
+  {"mm": [49.9, 129.1, 54.2, 141.9], "w": 4.3, "h": 12.8, "from": "ring"},
+  {"mm": [43.4, 129.1, 47.5, 141.8], "w": 4.1, "h": 12.7, "from": "ring"},
+  {"mm": [56.6, 129.1, 61.1, 141.8], "w": 4.5, "h": 12.7, "from": "ring"},
+  {"mm": [385.2, 39.1, 388.2, 41.5], "w": 3.0, "h": 2.4, "from": "ring"},
+  {"mm": [349.5, 10.1, 351.9, 13.0], "w": 2.4, "h": 2.8, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** component layout 772-06-001, size B (assumed) 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px), turned 90°",
+  "- **Ink extent:** 2–429 mm across, 0–288 mm up",
+  "- **Outlines:** line 1,667 rings, 10,606 straight (14,782 mm) / 3,339 curved (3,148 mm); text 107 rings, 727 straight (716 mm) / 202 curved (232 mm)",
+  "- **Circles and arcs:** 8 circles, 0 arcs; largest r 3.5 @ (316.0, 91.2), r 3.5 @ (37.6, 175.5), r 2.9 @ (37.9, 128.5), r 2.9 @ (47.6, 152.0)",
+  "- **Closed boxes:** 11"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1981 - microCOM - 7830-06-001 - SECONDARY TERMINAL PERSPECTIVE LAYOUT.jpg",
+ "version": 1,
+ "trace": "_traces/fb7d58ed2685f5ae.svg",
+ "sheet": {
+  "number": "7830-06-001",
+  "title": "Secondary Terminal Perspective Layout",
+  "dtype": "06",
+  "type": "component layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 90,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [2.5, 0.0, 431.8, 287.6],
+ "outlines": {
+  "line": {"rings": 1486, "straight": {"n": 14522, "mm": 18443.1}, "curved": {"n": 2634, "mm": 2753.9}},
+  "text": {"rings": 214, "straight": {"n": 1354, "mm": 1265.0}, "curved": {"n": 416, "mm": 481.8}}
+ },
+ "circles": [
+  {"c": [211.9, 164.4], "r": 1.2, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [219.0, 90.4], "r": 0.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [207.5, 92.2], "r": 0.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [237.7, 72.1], "r": 0.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [220.4, 87.5], "r": 0.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [206.8, 82.2], "r": 0.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [237.3, 76.2], "r": 0.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [236.2, 75.1], "r": 0.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [212.2, 86.0], "r": 0.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [198.1, 93.5], "r": 0.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [204.2, 81.3], "r": 0.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [233.8, 85.6], "r": 0.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [209.0, 86.4], "r": 0.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [211.7, 81.4], "r": 0.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [216.9, 83.6], "r": 0.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [256.3, 152.4, 262.8, 180.7], "w": 6.5, "h": 28.3, "from": "ring"},
+  {"mm": [210.5, 161.5, 213.7, 166.0], "w": 3.2, "h": 4.5, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [{"c": [224.5, 74.2], "r": 0.5, "lines": 0}],
+ "summary": [
+  "- **Sheet:** component layout 7830-06-001, size B (assumed) 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px), turned 90°",
+  "- **Ink extent:** 2–432 mm across, 0–288 mm up",
+  "- **Outlines:** line 1,486 rings, 14,522 straight (18,443 mm) / 2,634 curved (2,754 mm); text 214 rings, 1,354 straight (1,265 mm) / 416 curved (482 mm)",
+  "- **Circles and arcs:** 15 circles, 0 arcs; largest r 1.2 @ (211.9, 164.4), r 0.7 @ (219.0, 90.4), r 0.7 @ (207.5, 92.2), r 0.7 @ (237.7, 72.1)",
+  "- **Closed boxes:** 2",
+  "- **Dots (junctions):** 1"
+ ]
+}

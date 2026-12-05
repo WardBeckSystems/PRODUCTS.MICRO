@@ -1,0 +1,52 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1982 - microCOM - Instruction Manual.pdf",
+ "page": 29,
+ "version": 1,
+ "trace": "_traces/65a4e1d40e57fc0d-p29.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1415, 2000],
+  "mm": [305.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "29", "pages": "52"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 0.0, 304.9, 431.3],
+ "outlines": {
+  "line": {"rings": 74, "straight": {"n": 1323, "mm": 2888.3}, "curved": {"n": 138, "mm": 212.6}},
+  "text": {"rings": 143, "straight": {"n": 1687, "mm": 2139.6}, "curved": {"n": 381, "mm": 630.3}},
+  "tb": {"rings": 4, "straight": {"n": 123, "mm": 263.9}, "curved": {"n": 17, "mm": 38.3}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 10,
+  "lines": [
+   {"mm": [111.6, 417.6, 270.5, 428.6], "text": "WARD-BECK SYSTEMS LTD_"},
+   {"mm": [44.7, 409.1, 267.5, 423.0], "text": "WBS 841 PAOCRESS AVENUE SCARBOROUGH ONTARO NH 2x4"},
+   {"mm": [112.1, 407.2, 162.1, 412.5], "text": "TELEX: 065-25399"},
+   {"mm": [196.3, 406.8, 267.1, 412.0], "text": "TELEPHONE: 4161433-8550"},
+   {"mm": [122.2, 260.4, 194.5, 272.3], "text": "INS 8060"},
+   {"mm": [126.9, 248.5, 189.1, 256.7], "text": "DOCUMENTATION"}
+  ]
+ },
+ "title_block": {
+  "mm": [38.7, 400.5, 250.4, 431.8],
+  "from": "title-block words (training set)",
+  "text": ["WARD-BECK SYSTEMS LTD_", "WBS 841 PAOCRESS AVENUE SCARBOROUGH ONTARO NH 2x4", "TELEX: 065-25399", "TELEPHONE: 4161433-8550"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 306 × 432 mm, 1415 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–305 mm across, 0–431 mm up",
+  "- **Outlines:** line 74 rings, 1,323 straight (2,888 mm) / 138 curved (213 mm); text 143 rings, 1,687 straight (2,140 mm) / 381 curved (630 mm); tb 4 rings, 123 straight (264 mm) / 17 curved (38.3 mm)",
+  "- **Words (OCR):** 10 in 6 lines: WARD-BECK SYSTEMS LTD_ · WBS 841 PAOCRESS AVENUE SCARBOROUGH ONTARO NH 2x4 · TELEX: 065-25399 · TELEPHONE: 4161433-8550 · INS 8060 · DOCUMENTATION",
+  "- **Title block:** (39, 400)–(250, 432) mm: WARD-BECK SYSTEMS LTD_ · WBS 841 PAOCRESS AVENUE SCARBOROUGH ONTARO NH 2x4 · TELEX: 065-25399 · TELEPHONE: 4161433-8550"
+ ]
+}

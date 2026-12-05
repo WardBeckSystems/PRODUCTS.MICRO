@@ -1,0 +1,70 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1982 - microCOM - Instruction Manual.pdf",
+ "page": 16,
+ "version": 1,
+ "trace": "_traces/65a4e1d40e57fc0d-p16.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1415, 2000],
+  "mm": [305.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "16", "pages": "52"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 12.7, 291.0, 419.5],
+ "outlines": {
+  "line": {"rings": 22, "straight": {"n": 859, "mm": 2702.5}, "curved": {"n": 79, "mm": 120.0}},
+  "text": {"rings": 586, "straight": {"n": 4033, "mm": 4317.4}, "curved": {"n": 1268, "mm": 1858.3}},
+  "tb": {"rings": 1, "straight": {"n": 1, "mm": 0.6}, "curved": {"n": 2, "mm": 1.9}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 62,
+  "lines": [
+   {"mm": [28.5, 413.4, 137.7, 420.4], "text": "WARD-BECK BYSTEMS LTD."},
+   {"mm": [124.4, 373.7, 150.9, 379.2], "text": "SYSTEMS"},
+   {"mm": [153.3, 373.1, 193.7, 379.6], "text": "DESCRIPTI ON"},
+   {"mm": [108.4, 360.1, 210.3, 367.0], "text": "MicroCOM Communication System"},
+   {"mm": [43.0, 336.6, 54.2, 341.9], "text": "The"},
+   {"mm": [59.6, 335.1, 127.6, 342.8], "text": "secondary terminals"},
+   {"mm": [132.8, 335.1, 172.9, 341.6], "text": "contains no"},
+   {"mm": [177.3, 333.8, 275.1, 341.9], "text": "microprocessor based control"},
+   {"mm": [42.1, 328.6, 151.8, 335.6], "text": "circuitry AII controls; such as"},
+   {"mm": [155.0, 328.6, 183.9, 335.1], "text": "fixed or"},
+   {"mm": [187.4, 328.2, 242.5, 335.1], "text": "assignable lever"},
+   {"mm": [245.7, 327.1, 275.5, 335.0], "text": "keys are"},
+   {"mm": [42.1, 322.8, 159.6, 329.2], "text": "connected directly to the associated"},
+   {"mm": [162.4, 321.9, 217.8, 328.9], "text": "primary terminal"},
+   {"mm": [42.1, 310.5, 111.4, 316.9], "text": "Various combinations"},
+   {"mm": [114.9, 309.2, 168.0, 316.9], "text": "of primary and"},
+   {"mm": [170.8, 309.2, 275.1, 316.8], "text": "secondary communication termi-"},
+   {"mm": [43.0, 304.6, 56.3, 309.4], "text": "nals"},
+   {"mm": [59.4, 303.1, 180.1, 310.8], "text": "may be utilized fulfil the needs"},
+   {"mm": [116.4, 304.2, 122.8, 309.0], "text": "to"},
+   {"mm": [182.4, 302.7, 275.7, 309.9], "text": "of particular communications"},
+   {"mm": [115.3, 295.6, 158.5, 305.2], "text": "Figure on"},
+   {"mm": [41.9, 297.1, 111.6, 304.3], "text": "system requirements."},
+   {"mm": [162.8, 297.1, 177.9, 302.6], "text": "page"},
+   {"mm": [181.8, 296.9, 248.5, 303.8], "text": "2-9 Mlustrates some"},
+   {"mm": [252.2, 296.4, 274.8, 302.9], "text": "typical"},
+   {"mm": [42.1, 291.0, 89.0, 298.0], "text": "configurations_"},
+   {"mm": [151.8, 39.3, 162.6, 45.8], "text": "2-8"}
+  ]
+ },
+ "title_block": {"mm": [22.5, 365.1, 157.0, 429.1], "from": "title-block words (training set)", "text": ["WARD-BECK BYSTEMS LTD.", "SYSTEMS"]},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 306 × 432 mm, 1415 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–291 mm across, 13–420 mm up",
+  "- **Outlines:** line 22 rings, 859 straight (2,702 mm) / 79 curved (120 mm); text 586 rings, 4,033 straight (4,317 mm) / 1,268 curved (1,858 mm); tb 1 rings, 1 straight (0.6 mm) / 2 curved (1.9 mm)",
+  "- **Words (OCR):** 62 in 28 lines: WARD-BECK BYSTEMS LTD. · SYSTEMS · DESCRIPTI ON · MicroCOM Communication System · The · secondary terminals · contains no · microprocessor based control · circuitry AII controls; such as · fixed or · assignable lever · keys are",
+  "- **Title block:** (22, 365)–(157, 429) mm: WARD-BECK BYSTEMS LTD. · SYSTEMS"
+ ]
+}

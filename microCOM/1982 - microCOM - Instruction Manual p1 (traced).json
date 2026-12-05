@@ -1,0 +1,58 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1982 - microCOM - Instruction Manual.pdf",
+ "page": 1,
+ "version": 1,
+ "trace": "_traces/65a4e1d40e57fc0d-p1.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1415, 2000],
+  "mm": [305.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "1", "pages": "52"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 278.9, 431.8],
+ "outlines": {
+  "line": {"rings": 81, "straight": {"n": 1841, "mm": 5718.9}, "curved": {"n": 114, "mm": 266.6}},
+  "text": {"rings": 49, "straight": {"n": 984, "mm": 3879.8}, "curved": {"n": 90, "mm": 217.7}},
+  "tb": {"rings": 1, "straight": {"n": 21, "mm": 118.0}, "curved": {"n": 4, "mm": 6.3}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 12,
+  "lines": [
+   {"mm": [181.1, 400.7, 269.0, 424.0], "text": "WBS"},
+   {"mm": [179.6, 364.9, 267.7, 386.5], "text": "WBS"},
+   {"mm": [180.1, 326.2, 268.6, 349.5], "text": "WBS"},
+   {"mm": [179.2, 289.5, 268.1, 312.3], "text": "WBS"},
+   {"mm": [180.9, 252.6, 268.4, 274.2], "text": "WBS"},
+   {"mm": [180.9, 214.8, 269.0, 237.4], "text": "WBS"},
+   {"mm": [180.1, 178.1, 268.4, 199.9], "text": "WBS"},
+   {"mm": [180.9, 140.8, 269.0, 161.9], "text": "WBS"},
+   {"mm": [200.4, 112.7, 250.4, 119.7], "text": "WBS Microcom"},
+   {"mm": [190.0, 104.7, 264.0, 111.7], "text": "INSTRUCTION MANUAL"},
+   {"mm": [181.1, 65.8, 268.8, 87.7], "text": "WBS"},
+   {"mm": [181.4, 28.5, 268.8, 50.1], "text": "WBS"}
+  ]
+ },
+ "title_block": {
+  "mm": [173.1, 19.9, 275.2, 431.8],
+  "from": "title-block words (training set)",
+  "text": ["WBS", "WBS", "WBS", "WBS", "WBS", "WBS", "WBS", "WBS", "WBS Microcom", "INSTRUCTION MANUAL", "WBS", "WBS"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 306 × 432 mm, 1415 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–279 mm across, 0–432 mm up",
+  "- **Outlines:** line 81 rings, 1,841 straight (5,719 mm) / 114 curved (267 mm); text 49 rings, 984 straight (3,880 mm) / 90 curved (218 mm); tb 1 rings, 21 straight (118 mm) / 4 curved (6.3 mm)",
+  "- **Words (OCR):** 12 in 12 lines: WBS · WBS · WBS · WBS · WBS · WBS · WBS · WBS · WBS Microcom · INSTRUCTION MANUAL · WBS · WBS",
+  "- **Title block:** (173, 20)–(275, 432) mm: WBS · WBS · WBS · WBS · WBS · WBS · WBS · WBS · WBS Microcom · INSTRUCTION MANUAL · WBS · WBS"
+ ]
+}

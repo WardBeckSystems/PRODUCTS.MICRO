@@ -1,0 +1,78 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM/1982 - microCOM - Instruction Manual.pdf",
+ "page": 19,
+ "version": 1,
+ "trace": "_traces/65a4e1d40e57fc0d-p19.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1415, 2000],
+  "mm": [305.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "19", "pages": "52"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 290.4, 417.0],
+ "outlines": {
+  "line": {"rings": 352, "straight": {"n": 4442, "mm": 8389.6}, "curved": {"n": 704, "mm": 1085.3}},
+  "text": {"rings": 319, "straight": {"n": 2559, "mm": 2763.0}, "curved": {"n": 715, "mm": 1027.9}}
+ },
+ "circles": [{"c": [129.8, 181.7], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}],
+ "boxes": [
+  {"mm": [77.3, 187.8, 105.6, 201.0], "w": 28.3, "h": 13.2, "from": "ring", "words": ["SELeCT", "Latch"]},
+  {"mm": [140.6, 182.4, 170.8, 200.4], "w": 30.2, "h": 17.9, "from": "ring", "words": ["MATRIX", "CONTROL", "System"]},
+  {"mm": [77.3, 168.2, 105.6, 181.8], "w": 28.3, "h": 13.5, "from": "ring", "words": ["OutPUT", "MoNiTOR", "LATCH"]},
+  {"mm": [119.4, 137.5, 130.6, 147.7], "w": 11.2, "h": 10.1, "from": "ring"},
+  {"mm": [102.1, 144.0, 112.9, 147.0], "w": 10.8, "h": 3.0, "from": "ring"},
+  {"mm": [134.7, 138.4, 153.3, 146.4], "w": 18.6, "h": 8.0, "from": "ring"},
+  {"mm": [102.1, 137.3, 112.9, 140.1], "w": 10.8, "h": 2.8, "from": "ring"}
+ ],
+ "text": {
+  "words": 34,
+  "lines": [
+   {"mm": [27.4, 410.6, 134.9, 418.2], "text": "WARD-BECK SYSTEMS LTD"},
+   {"mm": [123.1, 370.3, 193.2, 376.7], "text": "SYSTEMS DESCRIPT ION"},
+   {"mm": [108.0, 357.7, 137.5, 364.2], "text": "MicroCOM"},
+   {"mm": [139.9, 356.2, 210.3, 364.9], "text": "Communication_System"},
+   {"mm": [41.0, 332.5, 63.0, 339.4], "text": "Figure"},
+   {"mm": [72.3, 332.1, 205.8, 340.0], "text": "below functionally iustrates the matrix"},
+   {"mm": [207.7, 331.4, 263.4, 339.1], "text": "monitor package."},
+   {"mm": [80.1, 241.6, 95.6, 245.9], "text": "MATRIX"},
+   {"mm": [123.3, 239.9, 144.9, 244.2], "text": "ISOLATION"},
+   {"mm": [200.4, 240.9, 218.5, 246.5], "text": "CEKTRAL"},
+   {"mm": [80.1, 237.7, 94.6, 241.5], "text": "INPUTS"},
+   {"mm": [122.2, 236.2, 146.4, 240.5], "text": "AMPLIF IERS"},
+   {"mm": [201.0, 237.3, 217.2, 242.1], "text": "MaTRIX"},
+   {"mm": [83.3, 191.9, 98.5, 196.3], "text": "SELeCT"},
+   {"mm": [147.7, 191.9, 163.4, 196.3], "text": "MATRIX"},
+   {"mm": [84.0, 187.6, 97.6, 191.9], "text": "Latch"},
+   {"mm": [146.6, 188.0, 163.9, 191.9], "text": "CONTROL"},
+   {"mm": [147.0, 183.3, 162.8, 188.6], "text": "System"},
+   {"mm": [83.3, 177.3, 98.9, 181.1], "text": "OutPUT"},
+   {"mm": [81.8, 172.5, 100.2, 176.8], "text": "MoNiTOR"},
+   {"mm": [84.4, 168.6, 97.4, 172.9], "text": "LATCH"},
+   {"mm": [192.4, 166.0, 228.0, 171.3], "text": "QUPUI MONITOR"},
+   {"mm": [107.1, 145.9, 113.6, 149.8], "text": "53"},
+   {"mm": [191.9, 145.9, 226.5, 150.9], "text": "MaTriX OUTPUTS"},
+   {"mm": [102.8, 139.5, 112.5, 144.3], "text": "6 0"},
+   {"mm": [90.5, 129.3, 142.3, 134.6], "text": "MZZIOAMATRIX HONITOR"},
+   {"mm": [150.9, 37.6, 164.5, 43.1], "text": "2-11"}
+  ]
+ },
+ "title_block": {"mm": [21.4, 361.6, 156.2, 427.0], "from": "title-block words (training set)", "text": ["WARD-BECK SYSTEMS LTD"]},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 306 × 432 mm, 1415 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–290 mm across, 0–417 mm up",
+  "- **Outlines:** line 352 rings, 4,442 straight (8,390 mm) / 704 curved (1,085 mm); text 319 rings, 2,559 straight (2,763 mm) / 715 curved (1,028 mm)",
+  "- **Circles and arcs:** 1 circles, 0 arcs; largest r 1.4 @ (129.8, 181.7)",
+  "- **Closed boxes:** 7; named: SELeCT Latch; MATRIX CONTROL System; OutPUT MoNiTOR LATCH",
+  "- **Words (OCR):** 34 in 27 lines: WARD-BECK SYSTEMS LTD · SYSTEMS DESCRIPT ION · MicroCOM · Communication_System · Figure · below functionally iustrates the matrix · monitor package. · MATRIX · ISOLATION · CEKTRAL · INPUTS · AMPLIF IERS",
+  "- **Title block:** (21, 362)–(156, 427) mm: WARD-BECK SYSTEMS LTD"
+ ]
+}
