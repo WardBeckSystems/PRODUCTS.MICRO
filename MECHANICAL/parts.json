@@ -1,0 +1,61 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "microAmp-BOT",
+   "name": "MicroAmp Bottom Cover",
+   "catalogue": "MicroAmp BOTTOM COVER",
+   "rohs": true,
+   "shop": "Metal Shop / MICRO",
+   "product": "microAMP"
+  },
+  {
+   "part": "microAmp-TOP-110",
+   "name": "MicroAmp Top Cover / 110",
+   "catalogue": "MicroAmp TOP COVER / 110",
+   "rohs": true,
+   "shop": "Metal Shop / MICRO",
+   "product": "microAMP"
+  },
+  {
+   "part": "microAmp-TOP-75",
+   "name": "MicroAmp Top Cover / 75",
+   "catalogue": "MicroAmp TOP COVER / 75",
+   "rohs": true,
+   "shop": "Metal Shop / MICRO",
+   "product": "microAMP"
+  },
+  {
+   "part": "microDemux-BOT",
+   "name": "MicroDemux Bottom Cover",
+   "catalogue": "MicroDemux BOTTOM COVER",
+   "rohs": true,
+   "shop": "Metal Shop / MICRO",
+   "product": "microDEMUX"
+  },
+  {
+   "part": "microDemux-TOP",
+   "name": "MicroDemux Top Cover",
+   "catalogue": "MicroDemux TOP COVER",
+   "rohs": true,
+   "shop": "Metal Shop / MICRO",
+   "product": "microDEMUX"
+  },
+  {
+   "part": "microMatch-Bottom",
+   "name": "MicroMatch Bottom Cover",
+   "catalogue": "MicroMatch Bottom Cover",
+   "rohs": true,
+   "shop": "Metal Shop / MICRO",
+   "product": "microMATCH"
+  },
+  {
+   "part": "microMatch-Top",
+   "name": "MicroMatch Top Cover",
+   "catalogue": "MicroMatch Top Cover",
+   "rohs": true,
+   "shop": "Metal Shop / MICRO",
+   "product": "microMATCH"
+  }
+ ]
+}
