@@ -1,0 +1,76 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - II Communications System.pdf",
+ "page": 3,
+ "version": 1,
+ "trace": "_traces/09ad4595cb8a523d-p3.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1501, 2000],
+  "mm": [324.1, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "3", "pages": "20"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [6.9, 0.0, 323.7, 415.2],
+ "outlines": {
+  "line": {"rings": 71, "straight": {"n": 1419, "mm": 4371.0}, "curved": {"n": 177, "mm": 241.4}},
+  "text": {"rings": 187, "straight": {"n": 1822, "mm": 2522.4}, "curved": {"n": 464, "mm": 734.7}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [6.9, 116.6, 9.3, 128.7], "w": 2.4, "h": 12.1, "from": "ring"},
+  {"mm": [6.9, 95.6, 9.3, 107.7], "w": 2.4, "h": 12.1, "from": "ring"},
+  {"mm": [6.9, 74.6, 9.5, 86.8], "w": 2.6, "h": 12.1, "from": "ring"},
+  {"mm": [6.9, 53.7, 9.9, 65.6], "w": 3.0, "h": 11.9, "from": "ring"},
+  {"mm": [6.9, 32.6, 9.9, 44.7], "w": 3.0, "h": 12.1, "from": "ring"}
+ ],
+ "text": {
+  "words": 14,
+  "lines": [
+   {"mm": [109.2, 382.6, 237.1, 392.9], "text": "WARD-BECK SYSTEMS"},
+   {"mm": [240.1, 383.4, 263.0, 393.3], "text": "LTD_"},
+   {"mm": [45.1, 373.3, 147.7, 387.2], "text": "WES 841 PAOGAESS"},
+   {"mm": [149.0, 377.4, 259.7, 384.1], "text": "AVENUE, SCARBOROUGH, ONTARIO M1A2x4"},
+   {"mm": [127.4, 371.6, 157.6, 378.3], "text": "035-25399"},
+   {"mm": [190.4, 373.1, 220.4, 378.8], "text": "TELEPHONE"},
+   {"mm": [223.7, 373.7, 260.4, 379.2], "text": "416/438-6550"},
+   {"mm": [109.2, 372.2, 125.4, 376.5], "text": "TELEX"},
+   {"mm": [133.2, 233.6, 180.5, 243.7], "text": "MicroCOM II"},
+   {"mm": [100.4, 221.1, 213.5, 231.6], "text": "COMMUNICATIONS SYSTEM"},
+   {"mm": [219.1, 74.3, 276.4, 81.2], "text": "MANUAL ISSUE #2"},
+   {"mm": [227.8, 62.2, 268.8, 68.7], "text": "March 17 , 1988"}
+  ]
+ },
+ "title_block": {
+  "mm": [102.8, 65.6, 282.8, 401.6],
+  "from": "title-block words (training set)",
+  "text": [
+   "WARD-BECK SYSTEMS",
+   "LTD_",
+   "AVENUE, SCARBOROUGH, ONTARIO M1A2x4",
+   "035-25399",
+   "TELEPHONE",
+   "416/438-6550",
+   "TELEX",
+   "MicroCOM II",
+   "COMMUNICATIONS SYSTEM",
+   "MANUAL ISSUE #2",
+   "March 17 , 1988"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 324 × 432 mm, 1501 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 7–324 mm across, 0–415 mm up",
+  "- **Outlines:** line 71 rings, 1,419 straight (4,371 mm) / 177 curved (241 mm); text 187 rings, 1,822 straight (2,522 mm) / 464 curved (735 mm)",
+  "- **Closed boxes:** 5",
+  "- **Words (OCR):** 14 in 12 lines: WARD-BECK SYSTEMS · LTD_ · WES 841 PAOGAESS · AVENUE, SCARBOROUGH, ONTARIO M1A2x4 · 035-25399 · TELEPHONE · 416/438-6550 · TELEX · MicroCOM II · COMMUNICATIONS SYSTEM · MANUAL ISSUE #2 · March 17 , 1988",
+  "- **Title block:** (103, 66)–(283, 402) mm: WARD-BECK SYSTEMS · LTD_ · AVENUE, SCARBOROUGH, ONTARIO M1A2x4 · 035-25399 · TELEPHONE · 416/438-6550 · TELEX · MicroCOM II · COMMUNICATIONS SYSTEM · MANUAL ISSUE #2 · March 17 , 1988"
+ ]
+}

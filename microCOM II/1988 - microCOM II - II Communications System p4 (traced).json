@@ -1,0 +1,46 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - II Communications System.pdf",
+ "page": 4,
+ "version": 1,
+ "trace": "_traces/09ad4595cb8a523d-p4.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [2000, 1501],
+  "mm": [431.8, 324.1],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "4", "pages": "20"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 54.8, 413.7, 322.6],
+ "outlines": {
+  "line": {"rings": 674, "straight": {"n": 8612, "mm": 16214.7}, "curved": {"n": 1364, "mm": 1720.0}},
+  "text": {"rings": 17, "straight": {"n": 183, "mm": 383.4}, "curved": {"n": 42, "mm": 101.2}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [33.2, 315.3, 44.0, 322.6], "w": 10.8, "h": 7.3, "from": "ring"},
+  {"mm": [54.2, 315.4, 64.8, 322.6], "w": 10.6, "h": 7.2, "from": "ring"},
+  {"mm": [75.1, 315.3, 86.0, 322.6], "w": 10.9, "h": 7.3, "from": "ring"},
+  {"mm": [192.2, 219.4, 198.6, 222.4], "w": 6.5, "h": 3.0, "from": "ring"},
+  {"mm": [236.0, 211.3, 239.6, 215.3], "w": 3.7, "h": 3.9, "from": "ring"},
+  {"mm": [138.4, 210.3, 146.6, 213.7], "w": 8.2, "h": 3.5, "from": "ring"},
+  {"mm": [111.8, 141.0, 114.2, 144.9], "w": 2.4, "h": 3.9, "from": "ring"},
+  {"mm": [104.7, 133.4, 106.9, 137.3], "w": 2.2, "h": 3.9, "from": "ring"}
+ ],
+ "text": {"words": 1, "lines": [{"mm": [259.1, 61.7, 357.3, 74.7], "text": "WBS MicroCOM II"}]},
+ "dots": [{"c": [81.9, 266.2], "r": 0.7, "lines": 0}],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 432 × 324 mm, 2000 × 1501 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–414 mm across, 55–323 mm up",
+  "- **Outlines:** line 674 rings, 8,612 straight (16,215 mm) / 1,364 curved (1,720 mm); text 17 rings, 183 straight (383 mm) / 42 curved (101 mm)",
+  "- **Closed boxes:** 8",
+  "- **Dots (junctions):** 1",
+  "- **Words (OCR):** 1 in 1 lines: WBS MicroCOM II"
+ ]
+}

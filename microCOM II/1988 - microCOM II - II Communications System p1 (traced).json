@@ -1,0 +1,58 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - II Communications System.pdf",
+ "page": 1,
+ "version": 1,
+ "trace": "_traces/09ad4595cb8a523d-p1.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1500, 2000],
+  "mm": [323.9, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "1", "pages": "20"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [2.2, 0.0, 323.8, 431.4],
+ "outlines": {
+  "line": {"rings": 396, "straight": {"n": 4367, "mm": 8642.8}, "curved": {"n": 503, "mm": 687.7}},
+  "text": {"rings": 48, "straight": {"n": 945, "mm": 3741.3}, "curved": {"n": 76, "mm": 144.5}},
+  "tb": {"rings": 5, "straight": {"n": 84, "mm": 356.5}, "curved": {"n": 5, "mm": 17.9}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 12,
+  "lines": [
+   {"mm": [183.3, 379.1, 274.0, 402.9], "text": "WBS"},
+   {"mm": [183.3, 343.1, 272.9, 366.3], "text": "WBS"},
+   {"mm": [183.5, 305.3, 273.1, 328.6], "text": "WBS"},
+   {"mm": [183.7, 267.9, 273.3, 291.2], "text": "WBS"},
+   {"mm": [183.5, 231.0, 273.1, 253.6], "text": "WBS"},
+   {"mm": [185.2, 194.3, 273.1, 215.9], "text": "WBS"},
+   {"mm": [183.9, 157.2, 272.9, 178.8], "text": "WBS"},
+   {"mm": [184.4, 120.5, 273.8, 141.8], "text": "WBS"},
+   {"mm": [209.0, 95.4, 245.7, 101.9], "text": "MicroCOM II"},
+   {"mm": [185.2, 89.0, 269.9, 96.1], "text": "COMMUNICATIONS SYSTEM"},
+   {"mm": [186.8, 45.3, 274.2, 66.9], "text": "WBS"},
+   {"mm": [185.5, 8.6, 274.2, 30.5], "text": "WBS"}
+  ]
+ },
+ "title_block": {
+  "mm": [176.8, 0.0, 280.7, 411.5],
+  "from": "title-block words (training set)",
+  "text": ["WBS", "WBS", "WBS", "WBS", "WBS", "WBS", "WBS", "WBS", "MicroCOM II", "COMMUNICATIONS SYSTEM", "WBS", "WBS"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 324 × 432 mm, 1500 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 2–324 mm across, 0–431 mm up",
+  "- **Outlines:** line 396 rings, 4,367 straight (8,643 mm) / 503 curved (688 mm); text 48 rings, 945 straight (3,741 mm) / 76 curved (144 mm); tb 5 rings, 84 straight (356 mm) / 5 curved (17.9 mm)",
+  "- **Words (OCR):** 12 in 12 lines: WBS · WBS · WBS · WBS · WBS · WBS · WBS · WBS · MicroCOM II · COMMUNICATIONS SYSTEM · WBS · WBS",
+  "- **Title block:** (177, 0)–(281, 412) mm: WBS · WBS · WBS · WBS · WBS · WBS · WBS · WBS · MicroCOM II · COMMUNICATIONS SYSTEM · WBS · WBS"
+ ]
+}

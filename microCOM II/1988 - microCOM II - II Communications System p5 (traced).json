@@ -1,0 +1,70 @@
+{
+ "drawing": "Products/MICRO SERIES/microCOM II/1988 - microCOM II - II Communications System.pdf",
+ "page": 5,
+ "version": 1,
+ "trace": "_traces/09ad4595cb8a523d-p5.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1501, 2000],
+  "mm": [324.1, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "5", "pages": "20"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [8.1, 0.0, 323.4, 415.2],
+ "outlines": {
+  "line": {"rings": 50, "straight": {"n": 1441, "mm": 4294.5}, "curved": {"n": 215, "mm": 300.0}},
+  "text": {"rings": 537, "straight": {"n": 3961, "mm": 4481.1}, "curved": {"n": 1312, "mm": 1954.3}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 30,
+  "lines": [
+   {"mm": [25.9, 385.4, 115.3, 393.3], "text": "WARD-BECK Systems"},
+   {"mm": [117.2, 386.9, 132.3, 393.6], "text": "LTD"},
+   {"mm": [123.5, 359.0, 190.0, 366.5], "text": "IABLE QF CONTENTS"},
+   {"mm": [95.9, 347.0, 218.3, 353.9], "text": "MictoCOM ILCOMMUNCATIONS SYSTEM"},
+   {"mm": [42.3, 321.3, 71.0, 328.7], "text": "SECTION"},
+   {"mm": [218.3, 322.3, 236.0, 329.1], "text": "PAGE"},
+   {"mm": [73.8, 303.6, 108.8, 309.8], "text": "Introduction"},
+   {"mm": [218.3, 304.6, 245.5, 310.9], "text": "1-] to 1-2"},
+   {"mm": [74.1, 291.5, 150.3, 297.9], "text": "Communications Terminals:"},
+   {"mm": [218.3, 292.1, 248.1, 298.8], "text": "2-1 to 2-11"},
+   {"mm": [74.3, 285.2, 96.7, 291.4], "text": "General"},
+   {"mm": [74.3, 278.9, 177.9, 285.7], "text": "The M7880 Communications Terminal"},
+   {"mm": [74.3, 272.2, 149.6, 279.0], "text": "The M7881 Expander Panel"},
+   {"mm": [74.9, 266.4, 200.1, 273.9], "text": "The M7882 Remote Communications Terminal"},
+   {"mm": [74.3, 260.2, 190.4, 266.9], "text": "The M7883 Remote Communications Panel"},
+   {"mm": [74.9, 248.1, 117.9, 254.3], "text": "Central Matrix:"},
+   {"mm": [218.9, 248.7, 245.7, 255.0], "text": "3-1 to 3-7"},
+   {"mm": [74.9, 241.8, 92.6, 248.0], "text": "Audio"},
+   {"mm": [61.3, 235.5, 96.3, 242.3], "text": "Control"},
+   {"mm": [74.9, 223.0, 141.8, 229.7], "text": "Technical Specifications"},
+   {"mm": [228.9, 224.1, 246.1, 230.3], "text": "to 4-3"},
+   {"mm": [75.1, 210.5, 158.0, 218.2], "text": "Monitoring and Test Facilities"},
+   {"mm": [194.3, 212.0, 246.6, 218.3], "text": "5-[ to 5-3"},
+   {"mm": [74.9, 197.8, 144.7, 205.4], "text": "PC Assignment Computer"},
+   {"mm": [219.4, 199.5, 228.2, 205.7], "text": "6-1"},
+   {"mm": [75.3, 185.5, 143.4, 193.4], "text": "MicroCOM II Integration"},
+   {"mm": [219.4, 186.8, 228.2, 193.0], "text": "7-1"},
+   {"mm": [170.3, 181.8, 182.9, 185.9], "text": "S`t"},
+   {"mm": [81.0, 162.4, 102.8, 169.1], "text": "Set"}
+  ]
+ },
+ "title_block": {"mm": [19.4, 376.8, 121.7, 402.0], "from": "title-block words (training set)", "text": ["WARD-BECK Systems"]},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 324 × 432 mm, 1501 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 8–323 mm across, 0–415 mm up",
+  "- **Outlines:** line 50 rings, 1,441 straight (4,294 mm) / 215 curved (300 mm); text 537 rings, 3,961 straight (4,481 mm) / 1,312 curved (1,954 mm)",
+  "- **Words (OCR):** 30 in 29 lines: WARD-BECK Systems · LTD · IABLE QF CONTENTS · MictoCOM ILCOMMUNCATIONS SYSTEM · SECTION · PAGE · Introduction · 1-] to 1-2 · Communications Terminals: · 2-1 to 2-11 · General · The M7880 Communications Terminal",
+  "- **Title block:** (19, 377)–(122, 402) mm: WARD-BECK Systems"
+ ]
+}
