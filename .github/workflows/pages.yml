@@ -1,0 +1,40 @@
+# This repo's own site (GitHub Pages). Its files come to 1.4 GB, over the 1 GB a Pages site may hold, so the site gets
+# the pages and every file up to 1 MB (about 160 MB); a link to a bigger file goes to GitHub
+# (tools/public_links.py in WBSps.ca writes those links). Added 2026-12-06 with the device pages.
+# © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca)
+name: Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - name: Pages and files up to 1 MB
+        run: |
+          mkdir _site
+          find . -path ./.git -prune -o -path ./_site -prune -o -type f \
+            \( -size -1000001c -o -name '*.html' -o -name '*.js' -o -name '*.css' \) -print0 \
+            | xargs -0 cp --parents -t _site
+          touch _site/.nojekyll
+          du -sh _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
